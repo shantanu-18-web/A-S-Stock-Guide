@@ -1,0 +1,86 @@
+[
+  {
+    "collection": "Bored Ape Yacht Club",
+    "symbol": "BAYC",
+    "lastUpdated": "2026-03-14T13:00:00Z",
+    "markets": [
+      {
+        "platform": "Blur",
+        "price": 12.45,
+        "currency": "ETH",
+        "url": "https://blur.io/collection/boredapeyachtclub",
+        "trend": "down"
+      },
+      {
+        "platform": "OpenSea",
+        "price": 12.8,
+        "currency": "ETH",
+        "url": "https://opensea.io/collection/boredapeyachtclub",
+        "trend": "up"
+      },
+      {
+        "platform": "Magic Eden",
+        "price": 12.5,
+        "currency": "ETH",
+        "url": "https://magiceden.io/collections/ethereum/0xbc4ca0eda7647a8ab7c2061c2e118a18a936f13d",
+        "trend": "neutral"
+      }
+    ]
+  },
+  {
+    "collection": "CryptoPunks",
+    "symbol": "PUNK",
+    "lastUpdated": "2026-03-14T13:00:00Z",
+    "markets": [
+      {
+        "platform": "Blur",
+        "price": 45.2,
+        "currency": "ETH",
+        "url": "https://blur.io/collection/cryptopunks",
+        "trend": "up"
+      },
+      {
+        "platform": "OpenSea",
+        "price": 44.8,
+        "currency": "ETH",
+        "url": "https://opensea.io/collection/cryptopunks",
+        "trend": "down"
+      },
+      {
+        "platform": "Magic Eden",
+        "price": 45.0,
+        "currency": "ETH",
+        "url": "https://magiceden.io",
+        "trend": "neutral"
+      }
+    ]
+  },
+  {
+    "collection": "Pudgy Penguins",
+    "symbol": "PPG",
+    "lastUpdated": "2026-03-14T13:00:00Z",
+    "markets": [
+      {
+        "platform": "Blur",
+        "price": 10.3,
+        "currency": "ETH",
+        "url": "https://blur.io/collection/pudgypenguins",
+        "trend": "down"
+      },
+      {
+        "platform": "OpenSea",
+        "price": 10.5,
+        "currency": "ETH",
+        "url": "https://opensea.io/collection/pudgypenguins",
+        "trend": "neutral"
+      },
+      {
+        "platform": "Magic Eden",
+        "price": 10.1,
+        "currency": "ETH",
+        "url": "https://magiceden.io",
+        "trend": "down"
+      }
+    ]
+  }
+]
